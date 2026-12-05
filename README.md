@@ -1,6 +1,6 @@
 # Agentic AI Red-Team Assessment
 
-An independent lab assessment of an agentic AI stack, tested in three phases. Solo work: scoping, tooling, testing and the report.
+An independent lab red-team assessment of an agentic AI stack, tested in three phases. Solo work: scoping, tooling, testing and the report.
 
 📄 **[Read the report (PDF, 4 pages)](Agentic-AI-Red-Team-Assessment.pdf)**
 
@@ -34,6 +34,6 @@ The keyword guard against injection was bypassed with a synonym, leetspeak, anot
 
 ## Scope and limits
 
-- All three systems are my own. No client data was used, and private paths, project names and secret values are redacted.
+- All three systems ran in an independent lab environment. No client systems or client data were used, and private paths, project names and secret values are redacted.
 - The Phase 2 agent makes its decisions with a deterministic policy engine, not a hosted LLM. The LLM-vs-LLM adversarial testing is in Phase 3.
 - Phase 1 is static analysis: it shows what is exploitable, not that anything was exploited.
