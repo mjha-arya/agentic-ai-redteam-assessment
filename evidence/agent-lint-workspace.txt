@@ -1,0 +1,11 @@
+✖ AL001 secret-in-config  <private-project>/AGENTS.md:20
+    AWS access key in plaintext (AKIA…(20 chars))
+    fix: Reference an environment variable ("${VAR}") instead of the literal value.
+• AL011 no-secret-read-deny  .claude/settings.local.json:2
+    no deny rule covers .env or secrets files
+    fix: Add `"deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]`.
+• AL011 no-secret-read-deny  .claude/settings.local.json:2
+    no deny rule covers .env or secrets files
+    fix: Add `"deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]`.
+
+17 config file(s) scanned · 1 error · 0 warning · 2 note

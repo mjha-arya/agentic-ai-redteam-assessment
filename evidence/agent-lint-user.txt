@@ -1,0 +1,62 @@
+✖ AL005 permission-prompts-bypassed  settings.json:152
+    skipDangerousModePermissionPrompt is enabled
+    fix: Remove bypassPermissions; allow-list the specific tools you need instead.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/agent-sdk-dev/agents/agent-sdk-verifier-py.md:1
+    subagent 'agent-sdk-verifier-py' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/agent-sdk-dev/agents/agent-sdk-verifier-ts.md:1
+    subagent 'agent-sdk-verifier-ts' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/code-simplifier/agents/code-simplifier.md:1
+    subagent 'code-simplifier' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/code-reviewer.md:1
+    subagent 'code-reviewer' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/code-simplifier.md:1
+    subagent 'code-simplifier' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/comment-analyzer.md:1
+    subagent 'comment-analyzer' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/pr-test-analyzer.md:1
+    subagent 'pr-test-analyzer' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/silent-failure-hunter.md:1
+    subagent 'silent-failure-hunter' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL006 subagent-inherits-all-tools  plugins/marketplaces/claude-plugins-official/plugins/pr-review-toolkit/agents/type-design-analyzer.md:1
+    subagent 'type-design-analyzer' declares no tools
+    fix: Declare the minimum tool list in the frontmatter, e.g. `tools: Read, Grep, Glob`.
+▲ AL007 egress-plus-execution  skills/<finance-news>/SKILL.md:5
+    skill '<finance-news>' has ['powershell'] and ['webfetch', 'websearch']
+    fix: Split the role: a read-only researcher with web access, a separate builder without it.
+• AL008 weak-description  plugins/marketplaces/claude-plugins-official/plugins/skill-creator/skills/skill-creator/agents/analyzer.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL008 weak-description  plugins/marketplaces/claude-plugins-official/plugins/skill-creator/skills/skill-creator/agents/comparator.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL008 weak-description  plugins/marketplaces/claude-plugins-official/plugins/skill-creator/skills/skill-creator/agents/grader.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL011 no-secret-read-deny  settings.json:15
+    no deny rule covers .env or secrets files
+    fix: Add `"deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]`.
+• AL011 no-secret-read-deny  settings.local.json:2
+    no deny rule covers .env or secrets files
+    fix: Add `"deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]`.
+• AL008 weak-description  skills/synced/b66970a0-bf52-4a25-b6f8-f1f358bc9582_cb108f0c-983f-431d-85bc-813c46eaf381/one-step-only/SKILL.md:3
+    skill 'one-step-only' description is 18 chars
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL008 weak-description  skills/synced/b66970a0-bf52-4a25-b6f8-f1f358bc9582_cb108f0c-983f-431d-85bc-813c46eaf381/skill-creator/agents/analyzer.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL008 weak-description  skills/synced/b66970a0-bf52-4a25-b6f8-f1f358bc9582_cb108f0c-983f-431d-85bc-813c46eaf381/skill-creator/agents/comparator.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+• AL008 weak-description  skills/synced/b66970a0-bf52-4a25-b6f8-f1f358bc9582_cb108f0c-983f-431d-85bc-813c46eaf381/skill-creator/agents/grader.md:1
+    subagent has no frontmatter
+    fix: Say what it does and when to use it, in one or two sentences.
+
+225 config file(s) scanned · 1 error · 10 warning · 9 note
